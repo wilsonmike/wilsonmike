@@ -1,6 +1,9 @@
-### [Mike Wilson]
-Building a toolkit for the sports prediction markets.
+**[SharpTerminal](https://sharpterminal.com)**  
+An open-source course on building a machine learning compiler from scratch.
 
-### [Experience]
-Current - Automotive e-commerce software (2023 - current)  
-Previous - Decorated apparel business operations software (2021-2023)
+**[BehaviorLayer](https://behaviorlayer.com)**  
+Understand how AI models discover and recommend your brand. Analyze your AI visibility and find opportunities to improve your rankings.
+
+### Links
+
+[SharpTerminal](https://sharpterminal.com) · [BehaviorLayer](https://behaviorlayer.com)
